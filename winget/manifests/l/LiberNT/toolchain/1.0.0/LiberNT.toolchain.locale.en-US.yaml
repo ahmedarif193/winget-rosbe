@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: LiberNT.toolchain
+PackageVersion: "1.0.0"
+PackageLocale: en-US
+Publisher: LiberNT
+PublisherUrl: https://libernt.com
+PublisherSupportUrl: https://github.com/ahmedarif193/winget-rosbe/issues
+Author: Ahmed Arif
+PackageName: LiberNT toolchain
+PackageUrl: https://github.com/ahmedarif193/winget-rosbe
+License: MIT
+LicenseUrl: https://github.com/ahmedarif193/winget-rosbe/blob/main/LICENSE
+ShortDescription: Build toolchain of LiberNT, a free Windows-compatible operating system
+Description: |-
+  The compilers and build tools that LiberNT is built with, for Windows.
+
+  `winget install` adds the `rosbe` command. Run `rosbe install` to
+  download and verify the toolchain bundle, then `rosbe enable` to add
+  the active toolchain directories to PATH.
+
+  The bundle provides LLVM (Clang) for every LiberNT target (x86, ARM,
+  AArch64, RISC-V, PowerPC), LLVM-MinGW (UCRT), MinGW-GCC, CMake, Ninja,
+  WinFlexBison and a Windows build of QEMU. The release notes list the
+  exact versions.
+
+  `rosbe update` refreshes the toolchain bundle. `rosbe remove` removes
+  the installed bundle and PATH entries.
+
+  Published by the LiberNT project. It is not a ReactOS release.
+Moniker: libernt-toolchain
+Tags:
+  - libernt
+  - bootstrapper
+  - build-environment
+  - cross-compiler
+  - llvm
+  - clang
+  - mingw
+  - gcc
+  - cmake
+  - ninja
+  - development
+  - operating-system
+ReleaseNotesUrl: https://github.com/ahmedarif193/winget-rosbe/releases/tag/v1.0.0
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0
