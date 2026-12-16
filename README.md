@@ -3,7 +3,7 @@
 [![Validation](https://github.com/ahmedarif193/winget-rosbe/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/ahmedarif193/winget-rosbe/actions/workflows/validate.yml)
 [![Publish](https://github.com/ahmedarif193/winget-rosbe/actions/workflows/release.yml/badge.svg?branch=main)](https://github.com/ahmedarif193/winget-rosbe/actions/workflows/release.yml)
 
-A cross-build toolchain for Windows, Linux, and macOS, with unofficial support for ReactOS.
+The cross-build toolchain of [LiberNT](https://github.com/LiberNT/LiberNT) for Windows, Linux, and macOS. It is not published by ReactOS.
 
 - Windows: `winget` installs the small `rosbe` bootstrapper, then `rosbe install` downloads and verifies the toolchain bundle.
 - Linux / macOS: a single bootstrap script auto-detects the host OS and architecture and installs the toolchain tree under `~/.local/opt/rosbe`.

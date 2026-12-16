@@ -90,7 +90,7 @@ PR_BODY="### ${PR_KIND} from [RosBE](https://github.com/ahmedarif193/winget-rosb
 - **Bootstrapper SHA256 (x64)**: \`${SHA256}\`
 - **Post-install**: \`rosbe install\` then \`rosbe enable\`
 
-A lightweight, winget-installable Rust bootstrapper with unofficial [ReactOS](https://reactos.org) support. The `winget` package installs `rosbe`, and `rosbe install` later downloads and verifies the RosBE toolchain bundle on demand.
+The build toolchain of [LiberNT](https://libernt.com), installed by a lightweight Rust bootstrapper. The `winget` package installs `rosbe`, and `rosbe install` later downloads and verifies the RosBE toolchain bundle on demand.
 
 #### Checklist
 

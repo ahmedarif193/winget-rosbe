@@ -11,31 +11,26 @@ PackageName: LiberNT toolchain
 PackageUrl: https://github.com/ahmedarif193/winget-rosbe
 License: MIT
 LicenseUrl: https://github.com/ahmedarif193/winget-rosbe/blob/main/LICENSE
-ShortDescription: RosBE bootstrapper and toolchain manager (unofficial ReactOS support)
+ShortDescription: Build toolchain of LiberNT, a free Windows-compatible operating system
 Description: |-
-  A lightweight, winget-installable Rust bootstrapper for RosBE.
+  The compilers and build tools that LiberNT is built with, for Windows.
 
   `winget install` adds the `rosbe` command. Run `rosbe install` to
-  download and verify the RosBE toolchain bundle, then `rosbe enable`
-  to add the active toolchain directories to PATH.
+  download and verify the toolchain bundle, then `rosbe enable` to add
+  the active toolchain directories to PATH.
 
-  Managed in this version:
-    - LLVM (Clang) 24             - llvm 20261009, one toolchain for every LiberNT target
-                                    (x86, ARM, AArch64, RISC-V, PowerPC)
-    - LLVM-MinGW (Clang) 24.0.0   - llvm-mingw 20261007 (UCRT), plus a RISC-V toolchain
-    - MinGW-GCC                  16.2.0    - crosstool-NG Canadian-cross (UCRT)
-    - CMake                      3.31.6
-    - Ninja                      1.12.1
-    - WinFlexBison (Flex+Bison)  2.5.25    - Flex 2.6.4 + Bison 3.8.2
-    - QEMU (Windows bundle)      11.1.0    - qemu.weilnetz.de build 20260811
+  The bundle provides LLVM (Clang) for every LiberNT target (x86, ARM,
+  AArch64, RISC-V, PowerPC), LLVM-MinGW (UCRT), MinGW-GCC, CMake, Ninja,
+  WinFlexBison and a Windows build of QEMU. The release notes list the
+  exact versions.
 
   `rosbe update` refreshes the toolchain bundle. `rosbe remove` removes
   the installed bundle and PATH entries.
 
-  Not an official ReactOS release. Intended for preview / early adoption.
-Moniker: rosbe
+  Published by the LiberNT project. It is not a ReactOS release.
+Moniker: libernt-toolchain
 Tags:
-  - reactos
+  - libernt
   - bootstrapper
   - build-environment
   - cross-compiler
